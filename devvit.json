@@ -1,0 +1,10 @@
+{
+  "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
+  "name": "subredit-guessr",
+  "blocks": {
+    "entry": "src/main.tsx"
+  },
+  "dev": {
+    "subreddit": "subredit_guessr_dev"
+  }
+}
